@@ -1,0 +1,16 @@
+# Restored modules
+/modules/
+
+# Generated solutions
+/*.sln
+/*.slnx
+
+# GSEVS internal state
+/.gsevs/modules.lock.json
+/.gsevs/cache/
+/.gsevs/temp/
+
+# Visual Studio
+.vs/
+bin/
+obj/
