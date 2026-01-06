@@ -1,0 +1,56 @@
+name: Build & Deploy Pages (from GSEVS-Cli/Page)
+
+on:
+  push:
+    branches: ["master"]
+  workflow_dispatch:
+  # Optionnel : rebuild auto (si tu ne veux pas toucher au repo public à chaque MAJ)
+  schedule:
+    - cron: "0 * * * *" # toutes les heures
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # On récupère le contenu du site depuis le repo privé (branch Page)
+      - name: Checkout site content (private repo)
+        uses: actions/checkout@v6
+        with:
+          repository: Galactic-Shrine/GSEVS-Cli
+          ref: Page
+          token: ${{ secrets.GSEVS_CLI_READ_TOKEN }}
+          path: site
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Build with Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./site
+          destination: ./_site
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./_site
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
