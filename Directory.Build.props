@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
     <!-- Version du projet -->
-    <InformationalVersion>1.0.0-Alpha</InformationalVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
 
     <!-- 
       Utiliser la commande `-[Nouveaux]-` pour ajouter une nouvelle entrée.
