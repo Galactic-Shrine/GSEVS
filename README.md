@@ -1,107 +1,33 @@
-<center>
-<img src="http://stargate.galactique.free.fr/Galactic-Shrine/Logos/1.3.1.png" alt="Logo" width="700" height="150" />
-</center>
+# ⋞Galactic-Shrine⋟ — Environment for Visual Studio
 
-# G.S.E.V.S. – Galactic-Shrine Environment pour Visual Studio *(GSEVS – .NET 8 / 9 / 10)*
+**GSEVS** · **G.S.E.V.S.** · C# and MSBuild · .NET 8 / 9 / 10
 
-GSEVS est le **dépôt principal orchestrateur** de l’environnement *Galactic-Shrine* destiné à la conception d’applications et de bibliothèques **.NET** sous **Visual Studio**.
+**English** · [Français](README.fr.md)
 
-> **Note**  
-> `G.S.E.V.S.` est l’appellation officielle du projet.  
-> `GSEVS` est utilisé comme nom technique (dépôts, dossiers, CLI).
+![.NET 8 / 9 / 10](https://img.shields.io/badge/.NET-8%20%7C%209%20%7C%2010-512BD4)
 
-Ce dépôt ne contient **pas directement le code des DLL**, mais fournit :
+Coordinates the libraries and demos that make up the Galactic-Shrine development environment. Source code is maintained in the module repositories; this repository provides the overview and shared build settings.
 
-- la structure globale du projet
-- les règles de build communes
-- la documentation
-- les scripts
-- les outils nécessaires à l’assemblage dynamique des modules
+**Status:** Multi-repository migration in progress.
 
----
+## Existing repositories
 
-## 🎯 Objectifs du projet
+- [GSEVS-GalacticShrine](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine)
+- [GSEVS-GalacticShrine-Configuration](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration)
+- [GSEVS-GalacticShrine-BaseDeDonnees](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-BaseDeDonnees)
+- [GSEVS-GalacticShrine-Tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Tests)
+- [GSEVS-GalacticShrine-Configuration-Tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration-Tests)
 
-- Fournir un **environnement modulaire et évolutif**
-- Permettre de travailler avec **un grand nombre de DLL indépendantes**
-- Générer automatiquement :
-  - des solutions Visual Studio (`.sln` / `.slnx`)
-  - en fonction des modules réellement utilisés
-- Préparer l’intégration d’un **CLI GSEVS** pour orchestrer :
-  - le téléchargement des modules
-  - la gestion des dépendances
-  - la génération des solutions
+## Documentation
 
----
+The modules build together in a project-specific development workspace. Place the root build settings here together with the modules at their original paths under Src/Dll and Tests. The current CLI is unchanged. Not all dependencies are published yet.
 
-## 🧩 Architecture générale
+[Changelog](CHANGELOG.md)
 
-- **Dépôt principal (ce dépôt)**  
-  - documentation
-  - licences
-  - scripts
-  - configuration globale (`Directory.Build.props`)
-  - CLI (à venir)
+## Contributors
 
-- **Dépôts modules (séparés)**  
-  Exemples :
-  - `GSEVS-GalacticShrine`
-  - `GSEVS-GalacticShrine-Configuration`
-  - etc.
+[Contribution history on GitHub](https://github.com/Galactic-Shrine/GSEVS/graphs/contributors)
 
-Chaque module est une DLL indépendante avec son propre fichier `.csproj`.
+## License
 
----
-
-## 🛠️ Génération des solutions
-
-Les fichiers suivants **ne sont pas versionnés dans ce dépôt** :
-
-- `.sln`
-- `.slnx`
-
-Ils sont destinés à être **générés automatiquement** en fonction :
-
-- des modules sélectionnés
-- des dépendances requises
-- de la configuration choisie (via CLI ou scripts)
-
----
-
-## 📦 Technologies
-
-- .NET 8 / 9 / 10
-- C#
-- Visual Studio
-- Git / GitHub
-- GitHub Actions
-- CLI GSEVS *(à venir)*
-
----
-
-## 📄 Branches
-
-> La liste des branches sera documentée ici.
-
----
-
-## 👥 Contributors
-
-En cas de problème avec un autre participant, merci de consulter le  
-[CODE OF CONDUCT](CODE_OF_CONDUCT.md).
-
-<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
-
-<!-- markdownlint-restore -->
-<!-- prettier-ignore-end -->
-<!-- ALL-CONTRIBUTORS-LIST:END -->
-
----
-
-## 📜 License
-
-Ce projet est sous licence **Mozilla Public License 2.0**.
-
-➡️ Voir le fichier [LICENSE](LICENSE.md)
+[GSEVS reference license](LICENSE.en.md).

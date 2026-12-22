@@ -11,7 +11,7 @@
 
     <!-- Compilation -->
     <ImplicitUsings>disable</ImplicitUsings>
-    <RuntimeIdentifiers>win;win-x64;win-x86;win-arm64;linux;linux-x64;linux-x86;linux-arm;linux-arm64;osx;osx-x64</RuntimeIdentifiers>
+    <!-- <RuntimeIdentifiers>win-x64;win-x86;win-arm64;linux-x64;linux-x86;linux-arm;linux-arm64;osx-x64;osx-arm64</RuntimeIdentifiers> -->
     <Platforms>AnyCPU;x64;x86;arm;arm64</Platforms>
     <!--<BaseOutputPath>..\..\..\Build</BaseOutputPath>-->
 
@@ -38,7 +38,7 @@
      -->
     <!-- Information -->
     <Authors>⋞Galactic-Shrine⋟</Authors>
-    <CopyrightDate>2023 - 2025</CopyrightDate>
+    <CopyrightDate>2017 - 2026</CopyrightDate>
     <Copyright>© $(CopyrightDate), $(Authors) - All rights reserved.$(ContributorAndCopyright.Replace("-[Nouveaux]-",  " © "))</Copyright>
 
     <!-- Frameworks -->
@@ -48,15 +48,15 @@
     <FrameworksSystem>net10.0-windows</FrameworksSystem>
   </PropertyGroup>
 
-  <PropertyGroup Condition="'$(TargetFramework)' == 'net8.0'">
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net8.0' or '$(TargetFramework)' == 'net8.0-windows' or '$(TargetFramework)' == 'net8.0-linux' or '$(TargetFramework)' == 'net8.0-macos'">
     <Product>.Net8</Product>
   </PropertyGroup>
 
-  <PropertyGroup Condition="'$(TargetFramework)' == 'net9.0'">
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net9.0' or '$(TargetFramework)' == 'net9.0-windows' or '$(TargetFramework)' == 'net9.0-linux' or '$(TargetFramework)' == 'net9.0-macos'">
     <Product>.Net9</Product>
   </PropertyGroup>
 
-  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0'">
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0' or '$(TargetFramework)' == 'net10.0-windows' or '$(TargetFramework)' == 'net10.0-linux' or '$(TargetFramework)' == 'net10.0-macos'">
     <Product>.Net10</Product>
   </PropertyGroup>
 
