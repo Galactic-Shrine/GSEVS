@@ -1,16 +1,16 @@
-# ⋞Galactic-Shrine⋟ — Environnement pour Visual Studio
+# ⋞Galactic-Shrine⋟ Environnement pour Visual Studio
 
-**GSEVS** · **G.S.E.V.S.** · C# et MSBuild · .NET 8 / 9 / 10
+**GSEVS** · **G.S.E.V.S.**  
+C# · cible minimale .NET 8 · SDK .NET 10 pour compiler  
+Dépôt : `GSEVS`
 
 [English](README.md) · **Français**
 
-![.NET 8 / 9 / 10](https://img.shields.io/badge/.NET-8%20%7C%209%20%7C%2010-512BD4)
+![.NET minimum 8](https://img.shields.io/badge/.NET-minimum%208-512BD4) [![Contributeurs](https://img.shields.io/badge/all_contributors-1-orange)](#contributeurs)
+
+## Présentation
 
 Réunit les bibliothèques et les démonstrations de l’environnement de développement Galactic-Shrine. Le code est maintenu dans les dépôts des modules ; ce dépôt fournit la vue d’ensemble et les réglages de compilation communs.
-
-**Statut :** En transition vers plusieurs dépôts.
-
-## Dépôts existants
 
 - [GSEVS-GalacticShrine](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine)
 - [GSEVS-GalacticShrine-Configuration](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration)
@@ -18,16 +18,19 @@ Réunit les bibliothèques et les démonstrations de l’environnement de dével
 - [GSEVS-GalacticShrine-Tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Tests)
 - [GSEVS-GalacticShrine-Configuration-Tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration-Tests)
 
+**Statut :** En transition vers plusieurs dépôts.
+
 ## Documentation
 
-Les modules se compilent ensemble dans un espace de développement par projet. Utiliser les réglages partagés à la racine et placer les modules à leurs chemins d’origine sous Src/Dll et Tests. La CLI actuelle reste inchangée. Toutes les dépendances ne sont pas encore publiées.
-
-[Historique des changements](CHANGELOG.fr.md)
+- [Historique des changements](CHANGELOG.fr.md)
+- [Espace de développement](Documentation/Espace-developpement.fr.md)
 
 ## Contributeurs
 
-[Historique des contributions sur GitHub](https://github.com/Galactic-Shrine/GSEVS/graphs/contributors)
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<table><tbody><tr><td align="center"><a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4" width="80" alt="Damien James Ramon"><br><sub><b>Damien James Ramon</b></sub></a><br><span title="Documentation">📖</span></td></tr></tbody></table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
 ## Licence
 
-[Licence de référence de GSEVS](LICENSE.md).
+[Mozilla Public License 2.0 (MPL-2.0)](LICENSE.md).
