@@ -20,6 +20,8 @@ Coordinates the libraries and demos that make up the Galactic-Shrine development
 
 **Status:** Multi-repository migration in progress.
 
+**Project credit:** ⋞Galactic-Shrine⋟.
+
 ## Documentation
 
 - [Changelog](CHANGELOG.md)
@@ -28,7 +30,7 @@ Coordinates the libraries and demos that make up the Galactic-Shrine development
 ## Contributors
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<table><tbody><tr><td align="center"><a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4" width="80" alt="Damien James Ramon"><br><sub><b>Damien James Ramon</b></sub></a><br><span title="Documentation">📖</span></td></tr></tbody></table>
+<table><tbody><tr><td align="center"><a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4" width="80" alt="GsKizuna"><br><sub><b>GsKizuna</b></sub></a><br><span title="Documentation">📖</span></td></tr></tbody></table>
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
 ## License
