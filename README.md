@@ -15,8 +15,8 @@ Coordinates the libraries and demos that make up the Galactic-Shrine development
 - [GSEVS-GalacticShrine](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine)
 - [GSEVS-GalacticShrine-Configuration](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration)
 - [GSEVS-GalacticShrine-BaseDeDonnees](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-BaseDeDonnees)
-- [GSEVS-GalacticShrine-Tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Tests)
-- [GSEVS-GalacticShrine-Configuration-Tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration-Tests)
+- [Core tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine/tree/master/Tests)
+- [Configuration tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration/tree/master/Tests)
 
 **Status:** Multi-repository migration in progress.
 

@@ -15,8 +15,8 @@ Réunit les bibliothèques et les démonstrations de l’environnement de dével
 - [GSEVS-GalacticShrine](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine)
 - [GSEVS-GalacticShrine-Configuration](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration)
 - [GSEVS-GalacticShrine-BaseDeDonnees](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-BaseDeDonnees)
-- [GSEVS-GalacticShrine-Tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Tests)
-- [GSEVS-GalacticShrine-Configuration-Tests](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration-Tests)
+- [Tests du socle](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine/tree/master/Tests)
+- [Tests de Configuration](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine-Configuration/tree/master/Tests)
 
 **Statut :** En transition vers plusieurs dépôts.
 
